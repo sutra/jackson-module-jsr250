@@ -66,9 +66,6 @@ public class Jsr250JsonSerializer extends BeanSerializer {
 					}
 				}
 			}
-			if (_anyGetterWriter != null) {
-				_anyGetterWriter.getAndSerialize(bean, gen, provider);
-			}
 		} catch (Exception e) {
 			String name = (i == props.length) ? "[anySetter]" : props[i].getName();
 			wrapAndThrow(provider, e, bean, name);
